@@ -1,0 +1,22 @@
+{
+  "name": "@semanticvoxelprotocol/compiler-l4-to-l3",
+  "version": "0.1.0",
+  "description": "SVP Compiler: L4 Logic Chain to L3 Logic Block",
+  "main": "dist/index.js",
+  "bin": {
+    "svp-compiler-l4-to-l3": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@semanticvoxelprotocol/ir": "workspace:*",
+    "@semanticvoxelprotocol/core": "workspace:*",
+    "yaml": "^2.4.0",
+    "commander": "^12.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@types/node": "^20.11.0"
+  }
+}
